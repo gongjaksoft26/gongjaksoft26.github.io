@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "app": "com.gongjaksoft.dutchpaycalculator",
+  "platform": "android",
+  "channel": "play",
+  "minSupportedBuild": 0,
+  "recommendedBuild": 12,
+  "cacheTtlSeconds": 21600,
+  "updatedAt": "2026-12-09"
+}
