@@ -4,7 +4,7 @@
   "platform": "android",
   "channel": "play",
   "minSupportedBuild": 0,
-  "recommendedBuild": 12,
+  "recommendedBuild": 14,
   "cacheTtlSeconds": 21600,
-  "updatedAt": "2026-12-09"
+  "updatedAt": "2026-12-11"
 }
